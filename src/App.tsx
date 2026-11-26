@@ -14,16 +14,16 @@ import ProtectedRoute from './components/admin/ProtectedRoute'
 function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
-        <Routes>
+    <BrowserRouter>
+      <Routes>
           {/* Public site */}
-          <Route path="/" element={<Layout />}>
-            <Route index element={<Home />} />
-            <Route path="about" element={<About />} />
-            <Route path="testimonials" element={<Testimonials />} />
-            <Route path="plan-your-trip" element={<PlanYourTrip />} />
-            <Route path="contact" element={<Contact />} />
-          </Route>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="about" element={<About />} />
+          <Route path="testimonials" element={<Testimonials />} />
+          <Route path="plan-your-trip" element={<PlanYourTrip />} />
+          <Route path="contact" element={<Contact />} />
+        </Route>
 
           {/* Admin */}
           <Route path="/admin/login" element={<AdminLogin />} />
@@ -37,8 +37,8 @@ function App() {
           >
             <Route index element={<TestimonialsAdmin />} />
           </Route>
-        </Routes>
-      </BrowserRouter>
+      </Routes>
+    </BrowserRouter>
     </AuthProvider>
   )
 }
