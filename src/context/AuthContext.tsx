@@ -3,9 +3,10 @@ import {
   useContext,
   useEffect,
   useState,
-  ReactNode,
-} from 'react'
-import { Session, User } from '@supabase/supabase-js'
+  } from 'react'
+
+import type {ReactNode} from 'react'
+import type { Session, User } from '@supabase/supabase-js'
 import { supabase } from '../lib/supabase'
 
 interface AuthContextType {

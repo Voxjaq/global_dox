@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
-import { Testimonial } from '../types/testimonial'
+import type { Testimonial } from '../types/testimonial'
 
 interface Props {
   testimonials: Testimonial[]

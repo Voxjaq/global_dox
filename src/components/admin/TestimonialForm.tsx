@@ -1,6 +1,7 @@
-import { useState, FormEvent, ChangeEvent } from 'react'
+import { useState } from 'react'
+import type { FormEvent,  ChangeEvent } from 'react'
 import { supabase } from '../../lib/supabase'
-import { Testimonial } from '../../types/testimonial'
+import type { Testimonial } from '../../types/testimonial'
 
 interface Props {
   testimonial?: Testimonial | null

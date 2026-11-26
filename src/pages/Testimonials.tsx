@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import CircularTestimonials from '../components/CircularTestimonials'
 import { supabase } from '../lib/supabase'
-import { Testimonial } from '../types/testimonial'
+import type { Testimonial } from '../types/testimonial'
 
 export default function Testimonials() {
   const [testimonials, setTestimonials] = useState<Testimonial[]>([])

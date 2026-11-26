@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
-import { Testimonial } from '../../types/testimonial'
+import type { Testimonial } from '../../types/testimonial'
 import { Plus, Pencil, Trash2, ArrowUp, ArrowDown } from 'lucide-react'
 import TestimonialForm from '../../components/admin/TestimonialForm'
 

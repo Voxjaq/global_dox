@@ -1,4 +1,5 @@
-import { useState, FormEvent } from 'react'
+import { useEffect, useState } from 'react'
+import type { FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../../context/AuthContext'
 
@@ -10,10 +11,11 @@ export default function AdminLogin() {
   const { signIn, user } = useAuth()
   const navigate = useNavigate()
 
-  // If already logged in, redirect
-  if (user) {
-    navigate('/admin', { replace: true })
-  }
+  useEffect(() => {
+    if (user) {
+      navigate('/admin', { replace: true })
+    }
+  }, [user, navigate])
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
