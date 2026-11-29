@@ -21,7 +21,7 @@ export default function AdminLayout() {
             </Link>
             <nav className="flex gap-6 text-sm">
               <Link
-                to="/admin"
+                to="/testimonials"
                 className="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
               >
                 Testimonials

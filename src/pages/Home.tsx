@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import bgimage from '../assets/global-dox.jpeg'
 
 export default function Home() {
   return (
@@ -8,7 +9,9 @@ export default function Home() {
         <div className="absolute inset-0 bg-[var(--color-navy)]">
           {/* Placeholder for hero image - replace with real high-quality photo */}
           <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-navy)] via-[#163a6b] to-[#0a1f3a] opacity-90" />
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=2000')] bg-cover bg-center opacity-40 mix-blend-overlay" />
+          <div 
+          style = {{backgroundImage: `url("${bgimage}")`}}
+          className={`absolute inset-0 bg-[url('/src/assets/global-dox.jpeg)] bg-cover bg-[center_20%] opacity-40 mix-blend-overlay`} />
         </div>
 
         <div className="relative max-w-7xl mx-auto px-6 lg:px-8 w-full">
@@ -20,10 +23,10 @@ export default function Home() {
               Travel with intention. Arrive transformed.
             </h1>
             <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-10 max-w-lg">
-              We craft private journeys that go beyond the ordinary — thoughtful itineraries, exceptional stays, and moments that stay with you.
+              We craft private journeys that go beyond the ordinary thoughtful itineraries, exceptional stays, and moments that stay with you.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link to="/plan-your-trip" className="btn-expensive-gold">
+              <Link to="/plan-your-trip" className="btn-expensive-gold rounded-md pd-10">
                 Plan Your Journey
               </Link>
               <Link to="/about" className="btn-expensive-secondary border-white/40 text-white hover:bg-white/10 hover:border-white">
