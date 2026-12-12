@@ -24,3 +24,8 @@ dist-ssr
 *.sw?
 
 .env
+
+# Local environment files (keep keys out of git)
+.env
+.env.local
+.env.*.local
